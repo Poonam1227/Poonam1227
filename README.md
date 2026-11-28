@@ -46,6 +46,6 @@ OOP • DSA • DBMS • REST APIs • API Development • Authentication • Cl
 
 💼 LinkedIn: linkedin.com/in/poonam-bora
 
-📌 GitHub: github.com/akashgaikwad-cmd
+📌 GitHub: github.com/Poonam1227
 
 ⭐ If you like my work, consider giving a star to my repositories! ⭐
