@@ -1,5 +1,6 @@
 Hi there! 👋 I'm Poonam Bora
- 🎯 Tech Freelancer | 💻 Android Developer | 📱 Web & Mobile Developer | 🎯 Problem Solver 
+
+🎯 Tech Freelancer | 💻 Android Developer | 📱 Web & Mobile Developer | 🎯 Problem Solver 
  
 👨‍💻 About Me
 🔭 Currently working on Medconnect Project
